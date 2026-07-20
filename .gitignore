@@ -1,0 +1,14 @@
+.next/
+node_modules/
+.pnpm-store/
+out/
+dist/
+build/
+.env
+.env.local
+.env.*.local
+.DS_Store
+*.log
+coverage/
+work/
+outputs/
